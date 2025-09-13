@@ -1,7 +1,7 @@
 import { app, BrowserWindow } from "electron";
 import * as path from "path";
-import { fileURLToPath } from 'url'; // Import fileURLToPath
-import { dirname } from 'path'; // Import dirname
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
 let mainWindow = null;
 function createWindow() {
     const __filename = fileURLToPath(import.meta.url);
@@ -13,9 +13,9 @@ function createWindow() {
             nodeIntegration: true,
         },
     });
-    // Charge une page HTML locale (plus tard ton frontend React buildé)
+    // Charge une page HTML localel
     //mainWindow.loadFile(path.join(__dirname, "index.html"));
-    mainWindow.loadURL("http://localhost:5173");
+    mainWindow.loadURL("http://localhost:3001");
     mainWindow.on("closed", () => {
         mainWindow = null;
     });

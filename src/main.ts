@@ -19,7 +19,7 @@ function createWindow() {
 
   // Charge une page HTML localel
   //mainWindow.loadFile(path.join(__dirname, "index.html"));
-    mainWindow.loadURL("http://localhost:5173");
+    mainWindow.loadURL("http://localhost:3001");
 
   mainWindow.on("closed", () => {
     mainWindow = null;
